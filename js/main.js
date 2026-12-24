@@ -125,7 +125,7 @@ function bild(jetzt) {
 }
 // Erst alle Grafikprogramme übersetzen und zwei Bilder fertig rechnen lassen, dann freigeben
 await vorbereiten(renderer, szene, () => bild(performance.now()), schritt(2));
-for (let i = 0; i < 2; i++) { renderer._nodes.nodeFrame.update(); bild(performance.now()); await renderer.backend.device.queue.onSubmittedWorkDone(); }
+for (let i = 0; i < 2; i++) { renderer._nodes.nodeFrame.update(); bild(performance.now()); await renderer.backend.device?.queue.onSubmittedWorkDone(); }
 renderer.setAnimationLoop(bild); bereit = true;
 el('meldung').textContent = 'Klicken zum Losgehen';
 
