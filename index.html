@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#07080c">
+<title>Burg Eschenwacht</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #07080c; color: #e9e2d2; font-family: Georgia, "Times New Roman", serif; user-select: none; }
+  canvas { position: fixed; inset: 0; width: 100%; height: 100%; display: block; }
+  #start { position: fixed; inset: 0; display: flex; flex-direction: column; justify-content: center; padding-left: 7vw; background: linear-gradient(90deg, rgba(4,5,9,.85), rgba(4,5,9,.3) 60%, transparent); cursor: pointer; }
+  #start h1 { font-weight: 400; font-size: clamp(38px, 6vw, 84px); margin: 0 0 .15em; }
+  #start p { margin: .3em 0; font-size: 19px; color: #d6cdb8; }
+  #start .tasten { font: 15px/1.8 "Segoe UI", sans-serif; color: #bfb8a6; margin-top: 1.6em; }
+  #start b { color: #ffc27a; font-weight: 600; }
+  #info { position: fixed; left: 18px; bottom: 14px; font: 14px "Segoe UI", sans-serif; color: #e9e2d2; text-shadow: 0 0 4px #000, 0 1px 2px #000; display: none; white-space: pre; }
+  .aus { display: none !important; }
+</style>
+<script type="importmap">
+{ "imports": {
+  "three": "./lib/build/three.webgpu.js",
+  "three/webgpu": "./lib/build/three.webgpu.js",
+  "three/tsl": "./lib/build/three.tsl.js",
+  "three/addons/": "./lib/examples/jsm/"
+} }
+</script>
+</head>
+<body>
+<div id="start"><h1>Burg Eschenwacht</h1><p id="meldung">Der Saal wird aufgebaut …</p>
+<div class="tasten"><b>W A S D</b> gehen &nbsp; <b>Maus</b> umsehen &nbsp; <b>Umschalt</b> rennen<br><b>C</b> ducken &nbsp; <b>Leertaste</b> springen &nbsp; <b>M</b> Ton aus/an &nbsp; <b>G</b> Grafik schnell/schön &nbsp; <b>Esc</b> Pause &nbsp; <b>F3</b> Messwerte</div></div>
+<div id="info"></div>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
